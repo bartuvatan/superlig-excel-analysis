@@ -2,7 +2,8 @@
 
 An end-to-end Excel project analysing five seasons of the Turkish Super Lig (2020-21 to 2024-25). I cleaned and combined the raw match data with Power Query, built a team-level table, answered five analytical questions with PivotTables, and summarised the results in an interactive dashboard.
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard_1.png)
+![Dashboard](dashboard_2.png)
 
 ## Questions
 1. Is there a home advantage, and did it shrink in the Covid season played without fans?
@@ -53,5 +54,5 @@ Excel: Power Query, PivotTables, GETPIVOTDATA, Slicers, Charts, INDEX/MATCH
 
 ## Files
 - `SuperLig_Analiz.xlsx` – workbook with queries, pivots and dashboard
-- `data/` – raw CSV files (one per season)
-- `dashboard.png` – dashboard screenshot
+- `2020-2021.csv … 2024-2025.csv` – raw match data (one file per season)
+- `dashboard_1.png, dashboard_2.png` – dashboard screenshots
